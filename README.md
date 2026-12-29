@@ -43,3 +43,5 @@ The mod only changes what you hear. Other players don't need it.
 ## Credits
 
 Made with [KSL](https://github.com/trbflxr/ksl) by trbflxr.
+
+Written with [Claude](https://claude.ai) by Anthropic.
